@@ -1,7 +1,9 @@
 <keymap version="1" name="Default copy 1" parent="Mac OS X 10.5+">
+  <action id="ActivateBookmarksToolWindow" />
   <action id="ChangesView.Revert" />
   <action id="Git.Branches" />
   <action id="OpenInlineChatAction">
     <keyboard-shortcut first-keystroke="shift ctrl g" />
   </action>
+  <action id="RunAnything" />
 </keymap>
